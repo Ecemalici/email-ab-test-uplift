@@ -1,0 +1,178 @@
+{
+  "customers": 64000,
+  "arm_sizes": {
+    "control": 21306,
+    "mens": 21307,
+    "womens": 21387
+  },
+  "checks": {
+    "sample_ratio_p": 0.903693,
+    "balance_p": {
+      "recency": 0.763083,
+      "history": 0.698036,
+      "mens": 0.671675,
+      "womens": 0.728879,
+      "newbie": 0.933858,
+      "zip_code_Surburban": 0.407755,
+      "zip_code_Urban": 0.928183,
+      "channel_Phone": 0.217778,
+      "channel_Web": 0.23343
+    },
+    "balance_min_p_holm": 1.0
+  },
+  "effects": {
+    "mens_visit": {
+      "baseline": 0.106167,
+      "treated": 0.182757,
+      "diff": 0.0765896,
+      "relative": 0.721405,
+      "low": 0.0699531,
+      "high": 0.083226,
+      "p": 1.36445e-112,
+      "p_holm": 8.18671e-112
+    },
+    "mens_conversion": {
+      "baseline": 0.00572609,
+      "treated": 0.0125311,
+      "diff": 0.00680501,
+      "relative": 1.18842,
+      "low": 0.00500007,
+      "high": 0.00860994,
+      "p": 1.50182e-13,
+      "p_holm": 6.00726e-13
+    },
+    "mens_spend": {
+      "baseline": 0.652789,
+      "treated": 1.42262,
+      "diff": 0.769827,
+      "relative": 1.17929,
+      "low": 0.48514,
+      "high": 1.05451,
+      "p": 1.16381e-07,
+      "p_holm": 3.49144e-07
+    },
+    "womens_visit": {
+      "baseline": 0.106167,
+      "treated": 0.1514,
+      "diff": 0.0452331,
+      "relative": 0.426055,
+      "low": 0.0388935,
+      "high": 0.0515727,
+      "p": 2.43245e-44,
+      "p_holm": 1.21622e-43
+    },
+    "womens_conversion": {
+      "baseline": 0.00572609,
+      "treated": 0.00883714,
+      "diff": 0.00311106,
+      "relative": 0.543313,
+      "low": 0.00149859,
+      "high": 0.00472352,
+      "p": 0.000156028,
+      "p_holm": 0.000312057
+    },
+    "womens_spend": {
+      "baseline": 0.652789,
+      "treated": 1.0772,
+      "diff": 0.424412,
+      "relative": 0.650152,
+      "low": 0.168957,
+      "high": 0.679868,
+      "p": 0.0011294,
+      "p_holm": 0.0011294
+    }
+  },
+  "mens_vs_womens": {
+    "visit": {
+      "baseline": 0.1514,
+      "treated": 0.182757,
+      "diff": 0.0313565,
+      "relative": 0.207109,
+      "low": 0.0242847,
+      "high": 0.0384282,
+      "p": 3.72474e-18
+    },
+    "conversion": {
+      "baseline": 0.00883714,
+      "treated": 0.0125311,
+      "diff": 0.00369395,
+      "relative": 0.418003,
+      "low": 0.00174341,
+      "high": 0.00564449,
+      "p": 0.000205973
+    },
+    "spend": {
+      "baseline": 1.0772,
+      "treated": 1.42262,
+      "diff": 0.345415,
+      "relative": 0.32066,
+      "low": 0.0325614,
+      "high": 0.658268,
+      "p": 0.0304687
+    }
+  },
+  "variance_removed_by_cuped": {
+    "visit": 0.026688,
+    "conversion": 0.00191993,
+    "spend": 0.000929348
+  },
+  "minimum_detectable_effect": {
+    "visit": 0.00836183,
+    "conversion": 0.00204814,
+    "spend": 0.314546
+  },
+  "uplift": {
+    "mens": {
+      "area_over_random": 0.927422,
+      "area_ci": [
+        -0.714755,
+        2.77856
+      ],
+      "share_of_gain_from_top_half": 0.507123,
+      "effect_bought_womens": {
+        "baseline": 0.111416,
+        "treated": 0.193974,
+        "diff": 0.0825581,
+        "relative": 0.740991,
+        "low": 0.0734077,
+        "high": 0.0917085,
+        "p": 1.64672e-69
+      },
+      "effect_not_bought_womens": {
+        "baseline": 0.0998132,
+        "treated": 0.168968,
+        "diff": 0.0691552,
+        "relative": 0.692846,
+        "low": 0.0595495,
+        "high": 0.0787609,
+        "p": 5.5647e-45
+      }
+    },
+    "womens": {
+      "area_over_random": 6.27202,
+      "area_ci": [
+        4.39767,
+        8.28422
+      ],
+      "share_of_gain_from_top_half": 0.802456,
+      "effect_bought_womens": {
+        "baseline": 0.111416,
+        "treated": 0.18453,
+        "diff": 0.0731145,
+        "relative": 0.656231,
+        "low": 0.0640733,
+        "high": 0.0821558,
+        "p": 2.80276e-56
+      },
+      "effect_not_bought_womens": {
+        "baseline": 0.0998132,
+        "treated": 0.110892,
+        "diff": 0.0110785,
+        "relative": 0.110992,
+        "low": 0.00240713,
+        "high": 0.0197498,
+        "p": 0.0122811
+      }
+    }
+  }
+}
